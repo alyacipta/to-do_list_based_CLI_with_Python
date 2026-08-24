@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Belajar dasar Python (variabel & tipe data)",
+    "done": true,
+    "created_at": "2026-08-24 07:00:00"
+  },
+  {
+    "id": 2,
+    "title": "Kerjakan latihan fungsi CRUD",
+    "done": true,
+    "created_at": "2026-08-24 07:30:00"
+  },
+  {
+    "id": 3,
+    "title": "Baca dokumentasi modul json di Python",
+    "done": false,
+    "created_at": "2026-08-24 08:00:00"
+  },
+  {
+    "id": 4,
+    "title": "Belanja bulanan",
+    "done": false,
+    "created_at": "2026-08-24 08:15:00"
+  },
+  {
+    "id": 5,
+    "title": "Olahraga sore",
+    "done": false,
+    "created_at": "2026-08-24 08:30:00"
+  }
+]
